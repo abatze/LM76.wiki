@@ -11,9 +11,9 @@
 - Pin 2 -> SCL
 
 ###Adresseinstellung:
+Wir der Sensor nach der folgenden Auflistung angeschlossen, so kann er unter Adresse: 0x48 angesprochen werden.
 - Pin 6 -> GND
 - Pin 7 -> GND
-Adresse: 0x48
 
 ##Hinweis
 Unbedingt den im Datenblatt angegebenen Kondensator (0.1uF) zwischen VCC und GND verwenden, sonst wird ein falscher Temperaturwert angezeigt.
