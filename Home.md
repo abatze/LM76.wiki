@@ -11,7 +11,7 @@
 - Pin 2 -> SCL
 
 ###Adresseinstellung:
-Wir der Sensor nach der folgenden Auflistung angeschlossen, so kann er unter Adresse: 0x48 angesprochen werden.
+Wir der Sensor nach der folgenden Auflistung angeschlossen, so kann er unter der `Adresse: 0x48` angesprochen werden.
 - Pin 6 -> GND
 - Pin 7 -> GND
 
