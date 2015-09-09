@@ -1,12 +1,12 @@
 # Temperatursensor LM76
 ## Anschluss
-Power:
+### Power:
 - Pin 8 --> 3V3
-- Pin 4 --> GND
-Datenverbindung (I2C):
++ Pin 4 --> GND
+### Datenverbindung (I2C):
 - Pin 1 --> SDA
 - Pin 2 --> SCL
-Adresseinstellung:
+### Adresseinstellung:
 - Pin --> GND
 - Pin --> GND
 ## Problembehandlung
