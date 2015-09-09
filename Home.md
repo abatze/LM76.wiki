@@ -3,17 +3,21 @@
 ##Anschluss
 
 ###Power:
-- Pin 8 --> 3V3
-- Pin 4 --> GND
+- Pin 8 -> 3V3
+- Pin 4 -> GND
 
 ###Datenverbindung (I2C):
-- Pin 1 --> SDA
-- Pin 2 --> SCL
+- Pin 1 -> SDA
+- Pin 2 -> SCL
 
 ###Adresseinstellung:
-- Pin --> GND
-- Pin --> GND
+- Pin 6 -> GND
+- Pin 7 -> GND
+Adresse: 0x48
 
 ##Hinweis
-Unbedingt den im Datenblatt angegebenen Kondensator verwenden, sonst wird ein falscher Temperaturwert angezeigt.
+Unbedingt den im Datenblatt angegebenen Kondensator (0.1uF) zwischen VCC und GND verwenden, sonst wird ein falscher Temperaturwert angezeigt.
+
+##Datenblatt
+[Texas Instruments LM76](http://www.ti.com/lit/ds/symlink/lm76.pdf)
 
